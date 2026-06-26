@@ -1,0 +1,11 @@
+original_variable,importance,importance_method
+HYPERTENSION,0.5167352,feature_importances_
+ALCOHOL_FREQ,0.12765053,feature_importances_
+BMI_CAT,0.108246386,feature_importances_
+CHOLESTEROL,0.07663966,feature_importances_
+INCOME,0.055343945,feature_importances_
+PHYS_ACTIVITY,0.043187797,feature_importances_
+EDUCATION,0.03531927,feature_importances_
+AGE,0.01745345,feature_importances_
+SEX,0.010488389,feature_importances_
+SMOKING,0.008935366,feature_importances_

@@ -1,0 +1,2 @@
+script,purpose,data_path,dataset_n,target_positive_cases,target_prevalence,outer_folds,inner_folds,threshold_folds,n_iter_randomized_search,random_state,started_at,finished_at
+nested_cv_model_comparison_resit.py,Nested cross-validation robustness check for model-ranking stability on the corrected resit analytical sample; held-out test set remains the primary final evaluation.,modeling_dataset_resit.csv,269215,41668,0.15477592258975167,5,3,5,12,42,2026-06-13T16:22:28,2026-06-13T16:42:13

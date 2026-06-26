@@ -1,0 +1,28 @@
+RESIT MODELING RUN SUMMARY
+
+Target definition: self-reported diagnosed diabetes status from BRFSS, not clinically verified diabetes.
+Dataset: modeling_dataset_resit.csv
+Dataset shape: (269215, 11)
+Target positives: 41668
+Target prevalence: 0.154776
+Train size: (215372, 10); Test size: (53843, 10)
+CV: StratifiedKFold(n_splits=5, shuffle=True, random_state=42)
+RandomizedSearchCV n_iter: 12
+
+Tuning objective: ROC-AUC, used as threshold-independent model-ranking objective during hyperparameter search.
+Threshold selection: F1-maximizing threshold selected from OOF training probabilities.
+Additional resit outputs: PR curves, expanded subgroup metrics, extended fairness-relevant gap summary, data-distribution context, calibration/Brier outputs.
+
+Best model by tuned OOF F1: XGBoost
+Selected threshold: 0.61
+
+Key output files:
+- resit_outputs\models\cv_oof_summary_resit.csv
+- resit_outputs\models\test_results_resit.csv
+- resit_outputs\models\test_probabilities_all_models_resit.csv
+- resit_outputs\models\pr_curve_data_resit.csv
+- resit_outputs\figures\pr_curves_models_resit.png
+- resit_outputs\subgroups\subgroup_metrics_with_distribution_resit.csv
+- resit_outputs\subgroups\fairness_gap_summary_extended_resit.csv
+- resit_outputs\subgroups\test_subgroup_distribution_resit.csv
+- resit_outputs\models\feature_importance_grouped_best_model_resit.csv

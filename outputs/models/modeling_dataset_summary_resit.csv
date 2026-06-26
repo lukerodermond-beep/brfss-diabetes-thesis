@@ -1,0 +1,6 @@
+metric,value
+dataset_file,modeling_dataset_resit.csv
+n_rows,269215
+n_columns,11
+positive_cases,41668
+prevalence,0.15477592258975167

@@ -1,0 +1,9 @@
+Metric,Estimate,95% interval,Interval method
+XGBoost ROC-AUC,0.803,0.799–0.808,Bootstrap
+XGBoost PR-AUC,0.414,0.404–0.426,Bootstrap
+XGBoost F1,0.459,0.451–0.467,Bootstrap
+XGBoost Recall/TPR,63.2%,62.2%–64.3%,Bootstrap
+Age × education Recall/TPR gap,50.1 pp,46.4 pp–53.7 pp,Binomial simulation
+Age × education FPR gap,41.3 pp,40.1 pp–42.4 pp,Binomial simulation
+Age × education EO gap,50.1 pp,46.4 pp–53.7 pp,Binomial simulation
+Sex × income EO gap,27.8 pp,26.8 pp–30.9 pp,Binomial simulation

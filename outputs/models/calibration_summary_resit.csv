@@ -1,0 +1,4 @@
+model,brier_score
+LogisticRegression_baseline,0.18762764825098568
+RandomForest,0.17654018888810008
+XGBoost,0.1862663822667556

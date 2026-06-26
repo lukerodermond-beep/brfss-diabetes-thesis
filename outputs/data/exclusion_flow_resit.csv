@@ -1,0 +1,4 @@
+step,n_remaining,n_removed_step
+Raw BRFSS 2023 respondents,433323,0
+Valid binary target: self-reported diagnosed diabetes vs no diabetes,418492,14831
+Complete cases on selected predictors,269215,149277

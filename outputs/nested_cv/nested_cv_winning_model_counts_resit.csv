@@ -1,0 +1,8 @@
+metric,model,n_outer_folds_ranked_first
+f1,XGBoost,5
+pr_auc,XGBoost,5
+precision,RandomForest,3
+precision,XGBoost,2
+recall,LogisticRegression_baseline,3
+recall,XGBoost,2
+roc_auc,XGBoost,5

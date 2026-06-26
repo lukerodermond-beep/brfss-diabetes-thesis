@@ -1,0 +1,39 @@
+feature,importance,importance_method
+cat__HYPERTENSION_1.0,0.51079625,feature_importances_
+cat__ALCOHOL_FREQ_No drinks in past 30 days,0.105144724,feature_importances_
+cat__CHOLESTEROL_1.0,0.07663966,feature_importances_
+cat__BMI_CAT_Obese,0.068256974,feature_importances_
+cat__PHYS_ACTIVITY_1.0,0.043187797,feature_importances_
+cat__BMI_CAT_Normal weight,0.03255574,feature_importances_
+cat__EDUCATION_6.0,0.022615053,feature_importances_
+cat__ALCOHOL_FREQ_Days per week,0.02073311,feature_importances_
+num__AGE,0.01745345,feature_importances_
+cat__SEX_Female,0.010488389,feature_importances_
+cat__INCOME_11.0,0.009653702,feature_importances_
+cat__INCOME_10.0,0.0064483266,feature_importances_
+cat__INCOME_2.0,0.006295185,feature_importances_
+cat__INCOME_1.0,0.0054025142,feature_importances_
+cat__BMI_CAT_Underweight,0.005320011,feature_importances_
+cat__INCOME_5.0,0.005102462,feature_importances_
+cat__INCOME_9.0,0.0049503753,feature_importances_
+cat__INCOME_4.0,0.0047885873,feature_importances_
+cat__EDUCATION_2.0,0.0046692877,feature_importances_
+cat__INCOME_8.0,0.004097201,feature_importances_
+cat__HYPERTENSION_3.0,0.00397661,feature_importances_
+cat__INCOME_3.0,0.0035938628,feature_importances_
+cat__INCOME_6.0,0.003095951,feature_importances_
+cat__EDUCATION_3.0,0.0029701092,feature_importances_
+cat__SMOKING_4.0,0.0027115215,feature_importances_
+cat__SMOKING_1.0,0.002198484,feature_importances_
+cat__SMOKING_3.0,0.0021346626,feature_importances_
+cat__BMI_CAT_Overweight,0.002113663,feature_importances_
+cat__HYPERTENSION_4.0,0.0019623523,feature_importances_
+cat__INCOME_7.0,0.0019157763,feature_importances_
+cat__SMOKING_2.0,0.0018906976,feature_importances_
+cat__EDUCATION_5.0,0.0018028694,feature_importances_
+cat__ALCOHOL_FREQ_Days in past 30 days,0.0017727015,feature_importances_
+cat__EDUCATION_4.0,0.0017115214,feature_importances_
+cat__EDUCATION_1.0,0.0015504297,feature_importances_
+cat__SEX_Male,0.0,feature_importances_
+cat__PHYS_ACTIVITY_2.0,0.0,feature_importances_
+cat__CHOLESTEROL_2.0,0.0,feature_importances_
